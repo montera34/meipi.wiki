@@ -10,4 +10,4 @@ In meipi.org we already have a tool to create and host user meipis. This open so
 
 ## Resources
 
-We have created a group where we all can discuss about the project. Feel free to join! :-) 
+We have created a [email list](http://groups.google.es/group/meipi) where we all can discuss about the project. Feel free to join! :-) 
